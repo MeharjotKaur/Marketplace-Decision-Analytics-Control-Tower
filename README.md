@@ -2,7 +2,7 @@
 
 An end-to-end decision-support system that transforms nine relational marketplace datasets into controlled management metrics, statistical exception alerts, seller portfolio segments, and a prioritised intervention queue.
 
-> Built with public historical Olist marketplace data. This portfolio project is not affiliated with Olist, American Express, or ZS Associates.
+> Built with public historical Olist marketplace data. This portfolio project is not affiliated with Olist.
 
 ## Executive summary
 
